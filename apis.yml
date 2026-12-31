@@ -1,0 +1,29 @@
+aid: supermacaw-com
+name: SuperMacaw
+description: 'SuperMacaw is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/supermacaw-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-30'
+modified: '2026-12-30'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://supermacaw.com
+- type: Documentation
+  url: https://supermacaw.com/docs/api
+x-submission-notes: 'SuperMacaw provides an API for managing partner programs and tracking referrals,
+  conversions and commissions. OpenAPI: https://supermacaw.com/openapi.json MCP server and setup: https://supermacaw.com/mcp
+  MCP reference: https://supermacaw.com/docs/mcp'
+x-submission-probe: root 200, docs/OpenAPI 200, checked 2026-12-30
