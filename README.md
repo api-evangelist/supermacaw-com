@@ -64,5 +64,145 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SuperMacaw is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://supermacaw.com
+SuperMacaw provides a platform for brands and partners to create, manage, and grow referral and partner programs. It offers tools to track applications, commissions, payouts, and analytics across multiple channels. The service includes an API for program management, custom order handling, and integration with AI agents, enabling automated partner onboarding and performance monitoring.
+
+**Areas:** Partner Management · Referral Tracking · API Platform · Marketing Automation · SaaS
+
+## SuperMacaw on APIs.io
+
+Everything profiled for SuperMacaw is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/supermacaw-com/](https://apis.io/providers/supermacaw-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (13)
+
+- [SuperMacaw Analytics API](https://apis.io/apis/supermacaw-com/supermacaw-com-analytics-api/) — The analytics API from SuperMacaw, for analytics.
+- [SuperMacaw Applications API](https://apis.io/apis/supermacaw-com/supermacaw-com-applications-api/) — The applications API from SuperMacaw, for applications.
+- [SuperMacaw Commissions API](https://apis.io/apis/supermacaw-com/supermacaw-com-commissions-api/) — The commissions API from SuperMacaw, for commissions.
+- [SuperMacaw Connection API](https://apis.io/apis/supermacaw-com/supermacaw-com-connection-api/) — The connection API from SuperMacaw, for connection.
+- [SuperMacaw Customers API](https://apis.io/apis/supermacaw-com/supermacaw-com-customers-api/) — The customers API from SuperMacaw, for customers.
+- [SuperMacaw Integrations API](https://apis.io/apis/supermacaw-com/supermacaw-com-integrations-api/) — The integrations API from SuperMacaw, for integrations.
+- [SuperMacaw Migrations API](https://apis.io/apis/supermacaw-com/supermacaw-com-migrations-api/) — The migrations API from SuperMacaw, for migrations.
+- [SuperMacaw Partners API](https://apis.io/apis/supermacaw-com/supermacaw-com-partners-api/) — The partners API from SuperMacaw, for partners.
+- [SuperMacaw Payouts API](https://apis.io/apis/supermacaw-com/supermacaw-com-payouts-api/) — The payouts API from SuperMacaw, for payouts.
+- [SuperMacaw Programs API](https://apis.io/apis/supermacaw-com/supermacaw-com-programs-api/) — The programs API from SuperMacaw, for programs.
+- [SuperMacaw Resources API](https://apis.io/apis/supermacaw-com/supermacaw-com-resources-api/) — The resources API from SuperMacaw, for resources.
+- [SuperMacaw Risk API](https://apis.io/apis/supermacaw-com/supermacaw-com-risk-api/) — The risk API from SuperMacaw, for risk.
+- [SuperMacaw Tools API](https://apis.io/apis/supermacaw-com/supermacaw-com-tools-api/) — The Tools API from SuperMacaw, for tools.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Supermacaw Com Webhooks](https://apis.io/asyncapis/supermacaw-com/supermacaw-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SuperMacaw Agentic Access](https://apis.io/agentic-access/supermacaw-com/supermacaw-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SuperMacaw API Rules](https://apis.io/rules/supermacaw-com/supermacaw-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SuperMacaw Authentication](https://apis.io/security/supermacaw-com/supermacaw-com-authentication/)
+- [SuperMacaw Domain Security](https://apis.io/security/supermacaw-com/supermacaw-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SuperMacaw Plans Pricing](https://apis.io/plans/supermacaw-com/supermacaw-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://supermacaw.com)
+- [Documentation](https://supermacaw.com/docs/api)
+- [API reference](https://supermacaw.com/openapi.json)
+- [Pricing](https://supermacaw.com/pricing)
+- [Changelog](https://supermacaw.com/changelog)
+- [Blog](https://supermacaw.com/blog)
+- [Security](https://supermacaw.com/security)
+- [Terms of service](https://supermacaw.com/terms)
+- [Privacy policy](https://supermacaw.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 57.0** — strong · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 52.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 31.0 |
+| Developer ergonomics | 48.1 |
+| Access clarity | 59.1 |
+
+**Agent readiness 49.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 25.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/supermacaw-com/](https://apis.io/providers/supermacaw-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SuperMacaw: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/supermacaw-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
